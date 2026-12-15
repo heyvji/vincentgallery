@@ -40,8 +40,8 @@ export default function App() {
       frameId = requestAnimationFrame(() => {
         glowEl.style.opacity = '1';
         glowEl.style.background = darkMode
-          ? `radial-gradient(500px circle at ${clientX}px ${clientY}px, rgba(16, 185, 129, 0.12), transparent 80%)`
-          : `radial-gradient(500px circle at ${clientX}px ${clientY}px, rgba(16, 185, 129, 0.08), transparent 80%)`;
+          ? `radial-gradient(500px circle at ${clientX}px ${clientY}px, rgba(240, 78, 35, 0.13), transparent 80%)`
+          : `radial-gradient(500px circle at ${clientX}px ${clientY}px, rgba(240, 78, 35, 0.08), transparent 80%)`;
       });
     };
 
@@ -61,7 +61,7 @@ export default function App() {
   }, [darkMode]);
 
   return (
-    <div className="min-h-screen relative selection:bg-brand-500 selection:text-white">
+    <div className="min-h-screen relative selection:bg-brand-500 selection:text-isabella-50">
       {/* Cursor Glow Overlay */}
       <div
         ref={glowRef}

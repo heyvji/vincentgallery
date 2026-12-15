@@ -19,61 +19,61 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(15, 23, 42, 0.6);
+  background: rgba(11, 26, 43, 0.85);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(16, 185, 129, 0.4);
+  background: rgba(240, 78, 35, 0.45);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(16, 185, 129, 0.7);
+  background: rgba(240, 78, 35, 0.8);
 }
 
 /* Glassmorphism helpers */
 .glass {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(244, 239, 230, 0.8);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(18, 39, 64, 0.12);
 }
 
 .dark .glass {
-  background: rgba(17, 24, 39, 0.7);
+  background: rgba(14, 32, 53, 0.78);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(244, 239, 230, 0.1);
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(252, 250, 246, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(229, 231, 235, 0.8);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(209, 195, 171, 0.65);
+  box-shadow: 0 10px 30px -10px rgba(11, 26, 43, 0.08);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .dark .glass-card {
-  background: rgba(17, 24, 39, 0.75);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  background: rgba(18, 39, 64, 0.78);
+  border: 1px solid rgba(244, 239, 230, 0.1);
+  box-shadow: 0 10px 30px -10px rgba(5, 13, 24, 0.55);
 }
 
 .glass-card:hover {
-  border-color: rgba(16, 185, 129, 0.4);
+  border-color: rgba(240, 78, 35, 0.45);
   transform: translateY(-4px);
-  box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.15);
+  box-shadow: 0 20px 40px -15px rgba(240, 78, 35, 0.18);
 }
 
 /* Radial Glow utility */
 .radial-glow {
-  background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.15), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(240, 78, 35, 0.15), transparent 70%);
 }
 
 .dark .radial-glow-cyan {
-  background: radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.12), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(247, 238, 158, 0.12), transparent 70%);
 }
 
 /* Subtle code font styling */

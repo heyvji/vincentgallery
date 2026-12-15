@@ -47,19 +47,19 @@ export default function Skills() {
   ];
 
   return (
-    <section id="skills" className="py-24 bg-gray-50/50 dark:bg-gray-900/30 relative">
+    <section id="skills" className="py-24 bg-isabella-200/60 dark:bg-medici-900/50 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-brand-50 dark:bg-brand-950/60 text-brand-600 dark:text-brand-400 border border-brand-200 dark:border-brand-800">
-            <Sparkles className="w-3.5 h-3.5" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-lemon-100 dark:bg-medici-800/80 text-brand-700 dark:text-lemon-200 border border-lemon-300/70 dark:border-lemon-300/25">
+            <Sparkles className="w-3.5 h-3.5 text-brand-500" />
             <span>Technical Capabilities</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-medici-950 dark:text-isabella-100 tracking-tight">
             Skills & Core Competencies
           </h2>
-          <p className="text-gray-600 dark:text-gray-400 text-base sm:text-lg">
+          <p className="text-medici-700/80 dark:text-isabella-300/80 text-base sm:text-lg">
             A versatile toolkit spanning mathematical ML modeling to production web apps.
           </p>
         </div>
@@ -76,7 +76,7 @@ export default function Skills() {
                 className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 ${
                   isActive
                     ? 'bg-brand-600 text-white shadow-md shadow-brand-600/25 scale-[1.02]'
-                    : 'glass-card text-gray-700 dark:text-gray-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-gray-100 dark:hover:bg-gray-800'
+                    : 'glass-card text-medici-800 dark:text-isabella-200 hover:text-brand-600 dark:hover:text-lemon-300 hover:bg-lemon-50 dark:hover:bg-medici-800'
                 }`}
               >
                 <Icon className="w-4 h-4" />
@@ -91,15 +91,15 @@ export default function Skills() {
           {skills[activeCategory].map((skill, idx) => (
             <div 
               key={idx}
-              className="glass-card p-4 rounded-xl border border-gray-200/80 dark:border-gray-800 flex flex-col justify-center space-y-2 hover:border-brand-500/40 transition-colors"
+              className="glass-card p-4 rounded-xl border border-isabella-300/80 dark:border-medici-700/80 flex flex-col justify-center space-y-2 hover:border-brand-500/40 transition-colors"
             >
-              <div className="flex items-center justify-between text-sm font-semibold text-gray-800 dark:text-gray-200">
+              <div className="flex items-center justify-between text-sm font-semibold text-medici-900 dark:text-isabella-100">
                 <span>{skill.name}</span>
-                <span className="text-xs font-mono text-brand-600 dark:text-brand-400">{skill.level}%</span>
+                <span className="text-xs font-mono text-brand-600 dark:text-lemon-300">{skill.level}%</span>
               </div>
-              <div className="w-full bg-gray-200 dark:bg-gray-800 h-2 rounded-full overflow-hidden">
+              <div className="w-full bg-isabella-300/70 dark:bg-medici-950 h-2 rounded-full overflow-hidden">
                 <div 
-                  className="bg-gradient-to-r from-brand-600 to-teal-400 h-full rounded-full transition-all duration-500 ease-out"
+                  className="bg-gradient-to-r from-brand-600 via-brand-500 to-lemon-400 h-full rounded-full transition-all duration-500 ease-out"
                   style={{ width: `${skill.level}%` }}
                 ></div>
               </div>
@@ -110,16 +110,16 @@ export default function Skills() {
         {/* Concepts & Soft Skills Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {/* Engineering Concepts */}
-          <div className="glass-card p-6 rounded-2xl border border-gray-200/80 dark:border-gray-800 space-y-4">
-            <div className="flex items-center gap-2.5 text-lg font-bold text-gray-900 dark:text-white">
-              <Lightbulb className="w-5 h-5 text-amber-500" />
+          <div className="glass-card p-6 rounded-2xl border border-isabella-300/80 dark:border-medici-700/80 space-y-4">
+            <div className="flex items-center gap-2.5 text-lg font-bold text-medici-950 dark:text-isabella-100">
+              <Lightbulb className="w-5 h-5 text-brand-500 dark:text-lemon-300" />
               <h3>Core Engineering Principles</h3>
             </div>
             <div className="flex flex-wrap gap-2">
               {concepts.map((concept, idx) => (
                 <span 
                   key={idx}
-                  className="text-xs font-medium px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-gray-800/80 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/60"
+                  className="text-xs font-medium px-3 py-1.5 rounded-lg bg-isabella-200/80 dark:bg-medici-900/90 text-medici-800 dark:text-isabella-200 border border-isabella-300 dark:border-medici-700/70"
                 >
                   {concept}
                 </span>
@@ -128,8 +128,8 @@ export default function Skills() {
           </div>
 
           {/* Professional & Soft Skills */}
-          <div className="glass-card p-6 rounded-2xl border border-gray-200/80 dark:border-gray-800 space-y-4">
-            <div className="flex items-center gap-2.5 text-lg font-bold text-gray-900 dark:text-white">
+          <div className="glass-card p-6 rounded-2xl border border-isabella-300/80 dark:border-medici-700/80 space-y-4">
+            <div className="flex items-center gap-2.5 text-lg font-bold text-medici-950 dark:text-isabella-100">
               <HeartHandshake className="w-5 h-5 text-brand-500" />
               <h3>Interpersonal & Leadership</h3>
             </div>
@@ -137,7 +137,7 @@ export default function Skills() {
               {softSkills.map((skill, idx) => (
                 <span 
                   key={idx}
-                  className="text-xs font-medium px-3 py-1.5 rounded-lg bg-brand-50/70 dark:bg-brand-950/40 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/50"
+                  className="text-xs font-medium px-3 py-1.5 rounded-lg bg-lemon-100/90 dark:bg-medici-900/80 text-medici-900 dark:text-lemon-200 border border-lemon-300/80 dark:border-lemon-300/25"
                 >
                   {skill}
                 </span>
